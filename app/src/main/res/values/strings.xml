@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TechHub</string>
+    <string name="nav_home">Каталог</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_cart">Корзина</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="nav_about">О приложении</string>
+
+    <string name="search_hint">Поиск гаджетов, брендов...</string>
+    <string name="category_all">Все</string>
+    <string name="category_smartphones">Смартфоны</string>
+    <string name="category_laptops">Ноутбуки</string>
+    <string name="category_audio">Аудио</string>
+    <string name="category_watches">Часы</string>
+    <string name="category_accessories">Аксессуары</string>
+
+    <string name="add_to_cart">В корзину</string>
+    <string name="in_cart">В корзине</string>
+    <string name="checkout">Оформить заказ</string>
+    <string name="order_placed_success">Заказ успешно оформлен!</string>
+
+    <string name="author_name">Әлібекұлы Асылан</string>
+    <string name="course_name">Разработка мобильных приложений</string>
+    <string name="university_name">Satbayev University</string>
+    <string name="app_version">Версия 1.0.0 (Build 100)</string>
+    <string name="about_app_description">TechHub — современный маркетплейс электроники и гаджетов. Курсовой проект выполнен в рамках обучения в Satbayev University.</string>
+    <string name="github_link">GitHub: github.com/asylan/TechHub</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#4F46E5</color> <!-- Modern Indigo -->
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#EEF2FF</color>
+    <color name="accent">#06B6D4</color> <!-- Electric Cyan -->
+    <color name="accent_pink">#EC4899</color> <!-- Pink Accent -->
+    <color name="emerald">#10B981</color> <!-- Emerald Green -->
+    <color name="gold">#F59E0B</color> <!-- Amber Gold -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="chip_selected">#4F46E5</color>
+    <color name="chip_unselected">#F1F5F9</color>
+    <color name="star_gold">#F59E0B</color>
+    <color name="navy_dark">#0F172A</color>
+    <color name="red_delete">#EF4444</color>
+    <color name="green_success">#10B981</color>
+</resources>
